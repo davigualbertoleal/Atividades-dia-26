@@ -1,0 +1,8 @@
+C:\Users\Davi\Documents\SharpDevelop Projects\FixacaoWindowsForms\FixacaoWindowsForms\obj\Debug\FixacaoWindowsForms.csprojResolveAssemblyReference.cache
+C:\Users\Davi\Documents\SharpDevelop Projects\FixacaoWindowsForms\FixacaoWindowsForms\obj\Debug\FixacaoWindowsForms.MainForm.resources
+C:\Users\Davi\Documents\SharpDevelop Projects\FixacaoWindowsForms\FixacaoWindowsForms\obj\Debug\FixacaoWindowsForms.csproj.GenerateResource.Cache
+C:\Users\Davi\Documents\SharpDevelop Projects\FixacaoWindowsForms\FixacaoWindowsForms\bin\Debug\FixacaoWindowsForms.exe.config
+C:\Users\Davi\Documents\SharpDevelop Projects\FixacaoWindowsForms\FixacaoWindowsForms\bin\Debug\FixacaoWindowsForms.exe
+C:\Users\Davi\Documents\SharpDevelop Projects\FixacaoWindowsForms\FixacaoWindowsForms\bin\Debug\FixacaoWindowsForms.pdb
+C:\Users\Davi\Documents\SharpDevelop Projects\FixacaoWindowsForms\FixacaoWindowsForms\obj\Debug\FixacaoWindowsForms.exe
+C:\Users\Davi\Documents\SharpDevelop Projects\FixacaoWindowsForms\FixacaoWindowsForms\obj\Debug\FixacaoWindowsForms.pdb
