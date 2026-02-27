@@ -1,0 +1,8 @@
+C:\Users\Davi\Documents\SharpDevelop Projects\TelaLoginValidacao\TelaLoginValidacao\bin\Debug\TelaLoginValidacao.exe.config
+C:\Users\Davi\Documents\SharpDevelop Projects\TelaLoginValidacao\TelaLoginValidacao\bin\Debug\TelaLoginValidacao.exe
+C:\Users\Davi\Documents\SharpDevelop Projects\TelaLoginValidacao\TelaLoginValidacao\bin\Debug\TelaLoginValidacao.pdb
+C:\Users\Davi\Documents\SharpDevelop Projects\TelaLoginValidacao\TelaLoginValidacao\obj\Debug\TelaLoginValidacao.csprojResolveAssemblyReference.cache
+C:\Users\Davi\Documents\SharpDevelop Projects\TelaLoginValidacao\TelaLoginValidacao\obj\Debug\TelaLoginValidacao.MainForm.resources
+C:\Users\Davi\Documents\SharpDevelop Projects\TelaLoginValidacao\TelaLoginValidacao\obj\Debug\TelaLoginValidacao.csproj.GenerateResource.Cache
+C:\Users\Davi\Documents\SharpDevelop Projects\TelaLoginValidacao\TelaLoginValidacao\obj\Debug\TelaLoginValidacao.exe
+C:\Users\Davi\Documents\SharpDevelop Projects\TelaLoginValidacao\TelaLoginValidacao\obj\Debug\TelaLoginValidacao.pdb
